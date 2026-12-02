@@ -294,7 +294,7 @@ jobs:
           set -euo pipefail
 
           RESOLVED=$(python3 \
-            "$HOME/.opencode/skills/${SKILL_NAME}/scripts/resolve_repo.py" \
+            "$HOME/.config/opencode/skills/${SKILL_NAME}/scripts/resolve_repo.py" \
             --sdk "$SDK" \
             --branch "$TAG")
 

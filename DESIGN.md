@@ -229,7 +229,7 @@ The workflow does not manually clone the SDK repository. It invokes the selected
 
 ```bash
 python3 \
-  "$HOME/.opencode/skills/${SKILL_NAME}/scripts/resolve_repo.py" \
+  "$HOME/.config/opencode/skills/${SKILL_NAME}/scripts/resolve_repo.py" \
   --sdk "$SDK" \
   --branch "$TAG"
 ```
